@@ -1,0 +1,56 @@
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Tool caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Model checkpoints and weights
+*.pth
+*.pt
+*.bin
+*.ckpt
+*.safetensors
+*.zip
+
+# Common experiment outputs
+pred.csv
+submission.csv
+results/
+outputs/
+runs/
+wandb/
+
+# Homework-specific generated / heavy files
+hw1/ckpt/
+hw1/HW1_dataset/
+hw1/src/glove.6B.*d.txt
+
+hw2/HW2_dataset/
+hw2/outputs/

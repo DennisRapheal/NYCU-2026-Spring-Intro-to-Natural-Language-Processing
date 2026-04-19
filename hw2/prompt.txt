@@ -1,0 +1,7 @@
+now I want to build up the training project in the following format:
+src/ 
+    model/ how to load Llama model give me a "Trainer" class 
+    train.py 
+    evaluate.py -> put validation function here inference.py
+
+    
